@@ -73,6 +73,6 @@ discord.on("presenceUpdate", (_, presence) => {
 
 discord.login(process.env.BOT_TOKEN);
 
-server.listen(PORT, () => {
-  console.log("Server running on", PORT);
+server.listen(PORT, "0.0.0.0", () => {
+  console.log("LISTENING on", PORT);
 });
